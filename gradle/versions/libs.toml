@@ -165,6 +165,7 @@ majestic-payments = { module = "tz.co.asoft:majestic-payments", version.ref = "a
 majestic-shared = { module = "tz.co.asoft:majestic-shared", version.ref = "asoft" }
 majestic-icons = { module = "tz.co.asoft:majestic-icons", version.ref = "asoft" }
 majestic-layouts = { module = "tz.co.asoft:majestic-layouts", version.ref = "asoft" }
+majestic-hugeicons-core = { module = "tz.co.asoft:majestic-hugeicons-core", version.ref = "asoft" }
 
 epsilon-core = { module = "tz.co.asoft:epsilon-core", version.ref = "asoft" }
 epsilon-fields = { module = "tz.co.asoft:epsilon-fields", version.ref = "asoft" }
