@@ -165,7 +165,16 @@ majestic-payments = { module = "tz.co.asoft:majestic-payments", version.ref = "a
 majestic-shared = { module = "tz.co.asoft:majestic-shared", version.ref = "asoft" }
 majestic-icons = { module = "tz.co.asoft:majestic-icons", version.ref = "asoft" }
 majestic-layouts = { module = "tz.co.asoft:majestic-layouts", version.ref = "asoft" }
-majestic-hugeicons-core = { module = "tz.co.asoft:majestic-hugeicons-core", version.ref = "asoft" }
+majestic-icons-hugeicons-core = { module = "tz.co.asoft:majestic-icons-hugeicons-core", version.ref = "asoft" }
+majestic-icons-hugeicons-stroke-standard = { module = "tz.co.asoft:majestic-icons-hugeicons-stroke-standard", version.ref = "asoft" }
+majestic-icons-hugeicons-stroke-rounded = { module = "tz.co.asoft:majestic-icons-hugeicons-stroke-rounded", version.ref = "asoft" }
+majestic-icons-hugeicons-stroke-sharp = { module = "tz.co.asoft:majestic-icons-hugeicons-stroke-sharp", version.ref = "asoft" }
+majestic-icons-hugeicons-solid-standard = { module = "tz.co.asoft:majestic-icons-hugeicons-solid-standard", version.ref = "asoft" }
+majestic-icons-hugeicons-solid-rounded = { module = "tz.co.asoft:majestic-icons-hugeicons-solid-rounded", version.ref = "asoft" }
+majestic-icons-hugeicons-solid-sharp = { module = "tz.co.asoft:majestic-icons-hugeicons-solid-sharp", version.ref = "asoft" }
+majestic-icons-hugeicons-bulk = { module = "tz.co.asoft:majestic-icons-hugeicons-bulk", version.ref = "asoft" }
+majestic-icons-hugeicons-duotone = { module = "tz.co.asoft:majestic-icons-hugeicons-duotone", version.ref = "asoft" }
+majestic-icons-hugeicons-twotone = { module = "tz.co.asoft:majestic-icons-hugeicons-twotone", version.ref = "asoft" }
 
 epsilon-core = { module = "tz.co.asoft:epsilon-core", version.ref = "asoft" }
 epsilon-fields = { module = "tz.co.asoft:epsilon-fields", version.ref = "asoft" }
