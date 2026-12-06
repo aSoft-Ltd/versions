@@ -1,5 +1,5 @@
 [versions]
-ktor = "3.3.3" #"3.2.2" # "3.0.0-beta-2" # "2.3.12" # "2.3.5"
+ktor = "3.6.2" # "3.3.3" #"3.2.2" # "3.0.0-beta-2" # "2.3.12" # "2.3.5"
 
 [libraries]
 http = { module = "io.ktor:ktor-http", version.ref = "ktor" }
